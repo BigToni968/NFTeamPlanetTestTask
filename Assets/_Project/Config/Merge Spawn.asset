@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82eca53efd2cf5244a7a211b06ed1736, type: 3}
+  m_Name: Merge Spawn
+  m_EditorClassIdentifier: 
+  <Chain>k__BackingField:
+  - {fileID: 11400000, guid: e9b8997c49ea8554cac0d8dbf341012d, type: 2}
+  - {fileID: 11400000, guid: 04633332f72072e4eb6eb8cc4004264f, type: 2}
